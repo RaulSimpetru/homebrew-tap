@@ -1,6 +1,6 @@
 cask "bloody-opinions" do
-  version "0.2.0"
-  sha256 "139a3ee2d807ea6f17e2e63f51709aebaf806d3702c919514cb8b1979389ca9f"
+  version "0.3.0"
+  sha256 "58fbfb25865728aa8700f483d34b6e14041ea8636287fdd8dfe598bf99c10997"
 
   url "https://github.com/RaulSimpetru/bloody-opinions/releases/download/v#{version}/Bloody-Opinions-mac.dmg"
   name "Bloody Opinions"

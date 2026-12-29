@@ -2,8 +2,7 @@ cask "bloody-opinions" do
   version "0.2.0"
   sha256 "139a3ee2d807ea6f17e2e63f51709aebaf806d3702c919514cb8b1979389ca9f"
 
-  url "https://github.com/RaulSimpetru/bloody-opinions/releases/download/v#{version}/Bloody-Opinions-mac.dmg",
-      verified: "github.com/RaulSimpetru/bloody-opinions/"
+  url "https://github.com/RaulSimpetru/bloody-opinions/releases/download/v#{version}/Bloody-Opinions-mac.dmg"
   name "Bloody Opinions"
   desc "Keeps what coding agents asked you, and what you answered, in one tree"
   homepage "https://simpetru.com/bloody-opinions/"
